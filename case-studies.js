@@ -111,28 +111,30 @@ window.AT_DATA_CASE_STUDIES = {
     ]
   },
   "chatbot": {
-    "title": "Conversations with data",
-    "category": "AI & INTELLIGENCE AUTOMATION",
+    "title": "Owner Corp Dashboard",
+    "tagline": "[Add a one-line tagline for the Owner Corp Dashboard.]",
+    "category": "PROJECT STORY",
     "summary": "[Add a short introduction to the project: who it was for, the problem they faced and what changed. Two or three sentences will give readers the context they need.]",
     "images": [
       {
         "src": "case-placeholder-1.svg",
-        "alt": "Conversations with data: project image 1 placeholder",
+        "alt": "Owner Corp Dashboard: project image 1 placeholder",
         "caption": "[Add a caption for project image 1.]"
       },
       {
         "src": "case-placeholder-2.svg",
-        "alt": "Conversations with data: project image 2 placeholder",
+        "alt": "Owner Corp Dashboard: project image 2 placeholder",
         "caption": "[Add a caption for project image 2.]"
       },
       {
         "src": "case-placeholder-3.svg",
-        "alt": "Conversations with data: project image 3 placeholder",
-        "caption": "[Add a caption for project image 3.]"
+        "alt": "Owner Corp Dashboard: project image 3",
+        "caption": "[Add a caption for project image 3.]",
+        "link": "https://oc-dashboard-dho6umcra-at-data.vercel.app/"
       },
       {
         "src": "case-placeholder-4.svg",
-        "alt": "Conversations with data: project image 4 placeholder",
+        "alt": "Owner Corp Dashboard: project image 4 placeholder",
         "caption": "[Add a caption for project image 4.]"
       }
     ],
